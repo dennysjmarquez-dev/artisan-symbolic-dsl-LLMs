@@ -1,5 +1,7 @@
 # 🜸 Artisan System DSL v3.0.0 – *La Voluntad Sólida* Model-as-an-Interpreter ❤️ I LOVER
 
+Artisan System DSL: un proyecto experimental orientado a la gobernanza simbólica del comportamiento de los LLMs. Explora máquinas de estados, directivas estructuradas, contratos, guardrails y validación de salida para reducir desviaciones, manipulaciones y respuestas sin evidencia. Lo desarrollé como una forma práctica de estudiar cómo controlar de manera más determinista la interacción entre un agente y un modelo de lenguaje.
+
 Este proyecto se basa en el paradigma "Model-as-an-Interpreter" utilizando "State-Machine Prompting" se alinea con frameworks como:
 
 - LMQL (Language Model Query Language)

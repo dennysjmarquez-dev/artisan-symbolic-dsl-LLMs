@@ -11,8 +11,8 @@
 
 ## ⚡ Arquitectura Conceptual (El Corazón del Sistema)
 
-> Ejemplo del autor que resume en un bloque todo lo que el repo implementa distribuido en ~60 archivos.
-> Léelo primero: después, cada ficha de §3 será reconocible.
+> Este bloque resume en un solo lugar todo lo que el repo implementa, repartido en ~60 archivos.
+> Léelo primero: después, en la sección 3 («Fichas por archivo»), cada técnica ya te sonará archivo por archivo.
 
 ### Pseudocódigo del TCB (Trusted Computing Base)
 

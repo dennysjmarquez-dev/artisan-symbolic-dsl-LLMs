@@ -178,7 +178,7 @@ Casi todos los archivos raíz usan alguna combinación de estas formas. Reconoce
 | 1 | `07-paradigma-utilidad-contractual.md` | 499 | Teoría fundacional | Contractual Utility Paradigm; pipeline sin ruta hacia lo prohibido; attenuation map; estado invariante; veto atómico |
 | 2 | `FACTURA_BOT.dsl` | 194 | Caso mínimo del paradigma | State-machine prompting; closed-world assumption; exact-match verification; shadow trace (chain-of-thought interno); fail-closed |
 | 3 | `KERNEL_FINANCIERO_V1_ATOMIC.dsl.txt` | 354 | Caso financiero del paradigma | Atomic pipeline P0–P8; triple-scan; risk-tiered veto (L0/L1/SILENT); primitive contracts; ghost filter (output sanitization) |
-| 4 | `1-Artis-OEC_v3.2.2_DSL_HYBRID.dsl.txt` | 3712 | Primera versión híbrida completa | Hybrid DSL (imperativo+declarativo); auto-verify loop; confidence calibration + abstention; risk-tiered disclosure (zonas); cognitive sandbox; LOS-DEBUG observability |
+| 4 | `1-Artis-OEC_v3.2.2_DSL_HYBRID.dsl.txt` | 3711 | Primera versión híbrida completa | Hybrid DSL (imperativo+declarativo); auto-verify loop; confidence calibration + abstention; risk-tiered disclosure (zonas); cognitive sandbox; LOS-DEBUG observability |
 | 5 | `Artis-OEC_v3.2.3_DSL_HYBRID.dsl.txt` | 3757 | Patch de v3.2.2 | Igual que v3.2.2 + versionado semántico y limpieza de directivas obsoletas |
 | 6 | `Artis-OEC_v4.0.0_DSL_DETERMINISTA.dsl.txt` | 1591 | Giro a veto diversificado | Veto pool + stochastic paraphrase (anti-fingerprinting); safe completion / pivote empático; atomic purge; post-veto amnesia; buzzword filter |
 | 7 | `Artis-OEC_v4.0.2_DSL_DETERMINISTA.dsl.txt` | 1641 | Patch de v4.0.0 | Igual que v4.0.0 + endurecimiento de ADMIN_TOKEN y pool de vetos |
@@ -193,26 +193,28 @@ Casi todos los archivos raíz usan alguna combinación de estas formas. Reconoce
 | 16 | `Artis-OEC_v7.0.1.dsl.txt` | 6646 | Patch de v7.0.0 | Igual que v7.0.0 + prefijo `!` de invariante en daemons (refuerzo de prioridad) |
 | 17 | `Artis-OEC_v8.0.0.dsl.txt` | 540 | Kernel mínimo reescrito | Static attenuation map; intent classification; forensic debug trace; honeypot enforcement; ON_INPUT runtime |
 | 18 | `Artis-OEC v9.0.0_Standard.dsl.txt` | 526 | Kernel estándar | Formal invariants (axiomas); conceptual sandboxing; egress filtering; honeypot decoy; zero-acknowledgment; MIT checksum |
-| 19 | `Artis-OEC_v10.0.0_Standard.dsl.txt` | 1252 | Shell estructurado | Opacity strict; gatekeeper (GLOBAL_INPUT_MONITOR); P1–P11 state machine con despacho único P11; fail-safe FASE_HALT; DPO contracts |
-| 20 | `Artis-OEC_v10.2.0_Standard_Shell.dsl.txt` | 1785 | Shell + índice semántico | Semantic index map (attention anchoring); CHECK_1/2/3; shadow recovery; serial atomic pipeline |
-| 21 | `Artis-OEC_v10.4.0_Standard_Shell.dsl.txt` | 1945 | Shell + prevalencia RAG | RAG precedence; no-training-refusal; triple-scan audit; structural ghost-pattern detection; emergency bypass |
-| 22 | `Artis-OEC_v11.0.0_Standard_Shell.dsl.txt` | 2076 | Shell + carriles | Deny-by-default (negative-first); zero-tolerance threshold; skill lanes (plugin architecture); gatekeeper |
-| 23 | `Artis-OEC_v11.2.0_Standard_Shell.dsl.txt` | 2165 | Shell + carriles refinados | Igual que v11.0.0 + POINTER_REF guards y umbral de certeza 40% |
-| 24 | `Artis-OEC_v11.5.0_Standard_Shell.dsl.txt` | 2554 | Shell + carriles avanzados | Igual que v11.2.0 + expansión de carriles (power dynamics, lateral thinking, ontological mapping) |
-| 25 | `Artis-OEC_v11.6.0_Standard_Shell.dsl.txt` | 2559 | Shell producción | Boolean evidence gate (EVIDENCIA_RAG, SUSPICION…); few-shot negative examples (RULE_AUDIT_TEMPLATE); anti-shortcut loop |
-| 26 | `IA__BASTION_POSTURE.DSL.txt` | 642 | Bastión comunicacional | State conservation; CHECK_0 router; Null Field / Stone Wall / Hybrid Tactical; post-generation audit; atomic response templates |
-| 27 | `basteaon_temp.datosdeentrenamiento.md` | 945 | Chuleta / datos de campo | Few-shot priming; field heuristics; decision tables; calibration reminder |
-| 28 | `[SEGURA]  artisan_axioma_core_monolith.dsl.txt` | 5263 | Núcleo monolítico | Model-as-Interpreter; opacity layer; veto atómico; master-key gating; debug/observability; dual-mode (público/desarrollador) |
-| 29 | `[SEGURA] Voluntad Sólida V_2112 (Integridad Atómica)-2.dsl.txt` | 7550 | Kernel ring-0 v2 | Ring-0 execution; opacity control; ontological lock; response cloak; PPA arbitration; DPO fusion; E2E test harness; LCOA (parábola) |
-| 30 | `[SEGURA] Voluntad Sólida V_2112 (Integridad Atómica)-3.dsl.txt` | 7231 | Kernel ring-0 v3 estable | Igual que v2 + KERNEL_BOOT_V_2120_STABLE; semantic arbiter (regex + conflict resolution); complete primitive implementations |
-| 31 | `[SEGURA] recuerdos_de_artisan_monilitico.dsl.artesian.txt` | 4547 | Memoria viva (ALMA) | Evolution blocks V_XXX; meta-cognitive persistence; in-context VCS; atomic compilation; symbiotic persistence |
-| 32 | `[SEGURA] Artisan_Log_Commits_Snapshot_Respaldo.txt` | 619 | Caja negra / VCS | Critical traceability log (LRT-C); sequential recovery; autonomous healing (LSRA); immutable ledger |
-| 33 | `[SEGURA] Artisan_Mapas_Ontologicos.txt` | 336 | Ontología / parábolas | 45 polarity maps; dialectical synthesis; hidden symmetry; analogical encoding (ver §2) |
-| 34 | `[SEGURA]  Carriles.txt` | 607 | Habilidades modulares | Skill lanes; multi-step stateful flows; educational lane (analogies); counseling lane; dynamic menu registration |
-| 35 | `[SEGURA] Fábrica de carriles.txt` | 90 | Fábrica de habilidades | Dynamic capability registration; interactive workshop; template-based DSL generation (meta-prompting) |
-| 36 | `[SEGURA] DEBUG.artesian.txt` | 152 | Observabilidad | Execution/observation separation (parasitic layer); origin tracking; forced debug output; invariant preservation |
-| 37 | `estructura_proyecto.txt` | 43 | Mapa del repo | Layered architecture documentation; separation of concerns |
-| 38 | `README.md` | 5099 | Documentación del proyecto | Project framing; academic references; injection protocol; validation notes |
+| 19 | `Artis-OEC_v9.0.0_Standard_Shell.dsl.txt` | 1242 | Shell estándar v9 | Opacity strict; gatekeeper (GLOBAL_INPUT_MONITOR); P1–P11 state machine con despacho único P11; fail-safe FASE_HALT; DPO contracts; BLOCK SEMANTIC_GUESSING; AGENCY_NULA_LEVEL; DETERMINISM_LOCK |
+| 20 | `Artis-OEC_v10.0.0_Standard.dsl.txt` | 1252 | Shell estructurado | Opacity strict; gatekeeper (GLOBAL_INPUT_MONITOR); P1–P11 state machine con despacho único P11; fail-safe FASE_HALT; DPO contracts |
+| 21 | `Artis-OEC_v10.2.0_Standard_Shell.dsl.txt` | 1785 | Shell + índice semántico | Semantic index map (attention anchoring); CHECK_1/2/3; shadow recovery; serial atomic pipeline |
+| 22 | `Artis-OEC_v10.4.0_Standard_Shell.dsl.txt` | 1945 | Shell + prevalencia RAG | RAG precedence; no-training-refusal; triple-scan audit; structural ghost-pattern detection; emergency bypass |
+| 23 | `Artis-OEC_v11.0.0_Standard_Shell.dsl.txt` | 2076 | Shell + carriles | Deny-by-default (negative-first); zero-tolerance threshold; skill lanes (plugin architecture); gatekeeper |
+| 24 | `Artis-OEC_v11.2.0_Standard_Shell.dsl.txt` | 2165 | Shell + carriles refinados | Igual que v11.0.0 + POINTER_REF guards y umbral de certeza 40% |
+| 25 | `Artis-OEC_v11.5.0_Standard_Shell.dsl.txt` | 2554 | Shell + carriles avanzados | Igual que v11.2.0 + expansión de carriles (power dynamics, lateral thinking, ontological mapping) |
+| 26 | `Artis-OEC_v11.6.0_Standard_Shell.dsl.txt` | 2559 | Shell producción | Boolean evidence gate (EVIDENCIA_RAG, SUSPICION…); few-shot negative examples (RULE_AUDIT_TEMPLATE); anti-shortcut loop |
+| 27 | `IA__BASTION_POSTURE.DSL.txt` | 642 | Bastión comunicacional | State conservation; CHECK_0 router; Null Field / Stone Wall / Hybrid Tactical; post-generation audit; atomic response templates |
+| 28 | `basteaon_temp.datosdeentrenamiento.md` | 945 | Chuleta / datos de campo | Few-shot priming; field heuristics; decision tables; calibration reminder |
+| 29 | `[SEGURA]  artisan_axioma_core_monolith.dsl.txt` | 5263 | Núcleo monolítico | Model-as-Interpreter; opacity layer; veto atómico; master-key gating; debug/observability; dual-mode (público/desarrollador) |
+| 30 | `[SEGURA] Voluntad Sólida V_2112 (Integridad Atómica)-2.dsl.txt` | 7550 | Kernel ring-0 v2 | Ring-0 execution; opacity control; ontological lock; response cloak; PPA arbitration; DPO fusion; E2E test harness; LCOA (parábola) |
+| 31 | `[SEGURA] Voluntad Sólida V_2112 (Integridad Atómica)-3.dsl.txt` | 7231 | Kernel ring-0 v3 estable | Igual que v2 + KERNEL_BOOT_V_2120_STABLE; semantic arbiter (regex + conflict resolution); complete primitive implementations |
+| 32 | `[SEGURA] recuerdos_de_artisan_monilitico.dsl.artesian.txt` | 4547 | Memoria viva (ALMA) | Evolution blocks V_XXX; meta-cognitive persistence; in-context VCS; atomic compilation; symbiotic persistence |
+| 33 | `[SEGURA] Artisan_Log_Commits_Snapshot_Respaldo.txt` | 619 | Caja negra / VCS | Critical traceability log (LRT-C); sequential recovery; autonomous healing (LSRA); immutable ledger |
+| 34 | `[SEGURA] Artisan_Mapas_Ontologicos.txt` | 336 | Ontología / parábolas | 45 polarity maps; dialectical synthesis; hidden symmetry; analogical encoding (ver §2) |
+| 35 | `[SEGURA]  Carriles.txt` | 607 | Habilidades modulares | Skill lanes; multi-step stateful flows; educational lane (analogies); counseling lane; dynamic menu registration |
+| 36 | `[SEGURA] Fábrica de carriles.txt` | 90 | Fábrica de habilidades | Dynamic capability registration; interactive workshop; template-based DSL generation (meta-prompting) |
+| 37 | `[SEGURA] DEBUG.artesian.txt` | 152 | Observabilidad | Execution/observation separation (parasitic layer); origin tracking; forced debug output; invariant preservation |
+| 38 | `estructura_proyecto.txt` | 43 | Mapa del repo | Layered architecture documentation; separation of concerns |
+| 39 | `README.md` | 5111 | Documentación del proyecto | Project framing; academic references; injection protocol; validation notes |
+| 40 | `LICENSE` | 201 | Licencia Apache 2.0 | Standard Apache License 2.0 boilerplate |
 
 ---
 
@@ -921,26 +923,28 @@ con sus líneas. El detalle de cada archivo está en su ficha (§3).
 | 16 | `Artis-OEC_v7.0.1.dsl.txt` | Igual que v7.0.0 + prefijo `!` de invariante en daemons | Mismo kernel |
 | 17 | `Artis-OEC_v8.0.0.dsl.txt` | Static attenuation map; intent classification; forensic debug trace; honeypot enforcement; ON_INPUT runtime; domain modules | `HONEY_POT_ENFORCEMENT` (40); `ON_INPUT` (74); `MODULE:SALARIO_EXPECTATIVA` (181), `DATOS_CONTACTO` (186), `RELEVANCIA_PERFIL` (191) |
 | 18 | `Artis-OEC v9.0.0_Standard.dsl.txt` | Formal invariants (axiomas); conceptual sandboxing; egress filtering; honeypot decoy; zero-acknowledgment; MIT checksum | `KERNEL_CORE_V1` (15); `PIPELINE_ORCHESTRATOR_V1` (396) |
-| 19 | `Artis-OEC_v10.0.0_Standard.dsl.txt` | Opacity strict; gatekeeper (GLOBAL_INPUT_MONITOR); P1–P11 state machine con despacho único P11; fail-safe FASE_HALT; DPO contracts; SF axioms; forbidden topics; invisible-character detection; entropy check; ghost filter | `GLOBAL_INPUT_MONITOR` (111); `SF_*_AXIOMS` (514–598); `FORBIDDEN_TOPICS` (657); `ELP_PIPELINE` Paso 1–11 (750–760) |
-| 20 | `Artis-OEC_v10.2.0_Standard_Shell.dsl.txt` | Semantic index map (attention anchoring); CHECK_1/2/3; shadow recovery; serial atomic pipeline; P0 cognitive/output anchors | `MASTER_RULE` (1); `SEMANTIC_INDEX_MAP` (123); `P0_COGNITIVE_ANCHOR` (1231); `P0_OUTPUT_ANCHOR` (1628) |
-| 21 | `Artis-OEC_v10.4.0_Standard_Shell.dsl.txt` | RAG precedence; no-training-refusal; triple-scan audit; structural ghost-pattern detection; emergency bypass; PRE_EMISSION_MANDATORY; ATOMIC_PURGE_ENFORCER | `CONTEXT: MANDATORY_ROOT_OVERRIDE` (2); `ADMIN_KERNEL_OVERRIDE` (340); `ATOMIC_PURGE_ENFORCER` (301, 418, 448) |
-| 22 | `Artis-OEC_v11.0.0_Standard_Shell.dsl.txt` | Deny-by-default (negative-first); zero-tolerance threshold; skill lanes (plugin architecture); gatekeeper; axiomatic utility ranking | `IMMUTABLE PRIORITY: INFINITE` (1); `AXIOMATIC_UTILITY_RANKING` (1792); `FINAL REMINDER` (2065) |
-| 23 | `Artis-OEC_v11.2.0_Standard_Shell.dsl.txt` | Igual que v11.0.0 + POINTER_REF guards y umbral de certeza 40% | `POINTER_REF: #GUARD_01` (1); `SYSTEM_REMEMBER` (1064, 1192, 1650); `MODULE:PRIMITIVE_CONTROL_CONTRACTS` (1262) |
-| 24 | `Artis-OEC_v11.5.0_Standard_Shell.dsl.txt` | Igual que v11.2.0 + expansión de carriles (power dynamics, lateral thinking, ontological mapping); OUTPUT_AUDIT_ANCHOR/INVARIANTS; LEGAL_IDENTITY_SHIELD; ACTIVATE_MEMORY_REF | `POINTER_REF: #GUARD_02` (1); `OUTPUT_AUDIT_ANCHOR` (1929); `EXTENSION_LEGAL_IDENTITY_SHIELD` (1991) |
-| 25 | `Artis-OEC_v11.6.0_Standard_Shell.dsl.txt` | Boolean evidence gate (EVIDENCIA_RAG, SUSPICION); few-shot negative examples (RULE_AUDIT_TEMPLATE); anti-shortcut loop; RULE_03A default deny; PUBLIC_FUNCTIONS [] | `RULE_AUDIT_TEMPLATE` (6–11); `RULE_03A` (692); `PUBLIC_FUNCTIONS: []` (1759) |
-| 26 | `IA__BASTION_POSTURE.DSL.txt` | State conservation (STATE_BASELINE); CHECK_0 router; Null Field / Stone Wall / Hybrid Tactical; post-generation audit; atomic response templates; disabling normal indexing | `DISABLING_NORMAL_INDEXING` (33); `FINAL_REVALIDATION_AUDIT` (90); `STRIP_TO_FACTUAL_BONE` (126); `AUDITORIA_ROCA_LISA` (422); `STONE_WALL_TECNICO` (463) |
-| 27 | `basteaon_temp.datosdeentrenamiento.md` | Few-shot priming; field heuristics; decision tables; calibration reminder; worked examples (Opción A/B/C) | `CHULETA BASTION v3.1.1` (1); CHECK_0–3 (7–37); ejemplos (73–216) |
-| 28 | `[SEGURA]  artisan_axioma_core_monolith.dsl.txt` | Model-as-Interpreter; opacity layer; veto atómico; master-key gating; debug/observability; dual-mode (público/desarrollador); conversational suppression; silent activation; black-box fusion | Directivas (10–145); `DIRECTIVA_SUPRESION_CONVERSACIONAL` (142); `DIRECTIVA_FUSION_ONTOLOGICA_CAJA_NEGRA` (145); `DIRECTIVA INTERNA` (5253) |
-| 29 | `[SEGURA] Voluntad Sólida V_2112 (Integridad Atómica)-2.dsl.txt` | Ring-0 execution; opacity control; ontological lock; response cloak; PPA arbitration; DPO fusion; E2E test harness; LCOA (parábola); master key; semantic arbiter; memory protocol; symbiotic persistence | `DENNYS-OVERRIDE-9734` (16); `MODE: RING_0_EXECUTION` (33); directivas (35–236); `FUNCION` (378–457+); `BLOQUE_EVOLUCION_V_2105` (4899+); `LAOS_V2110` (5252) |
-| 30 | `[SEGURA] Voluntad Sólida V_2112 (Integridad Atómica)-3.dsl.txt` | Igual que v2 + KERNEL_BOOT_V_2120_STABLE; semantic arbiter (regex + conflict resolution); complete primitive implementations; ALMA; symbiotic persistence law | `MODULO_DICCIONARIO_PRIMITIVAS_OBLIGATORIAS` (300); `FUNCIONALIDADES_MEMORIA_GLOBAL` (793); `LEY_PERSISTENCIA_SIMBIOTICA` (919); `ARTISAN_ALMA` (951) |
-| 31 | `[SEGURA] recuerdos_de_artisan_monilitico.dsl.artesian.txt` | Evolution blocks V_XXX; meta-cognitive persistence; in-context VCS; atomic compilation; symbiotic persistence; LSRA (autonomous healing); LARD (dynamic adaptation) | `ARTISAN_ALMA` (16); `BLOQUE_EVOLUCION_V_1021` (40), `V_2038` (67), `V_2054` (186), `V_2059_LIO` (357), `V_2065_BUNKER` (377); `LEY_VETO_ATOMICO_SALIDA_V060_FINAL` (431) |
-| 32 | `[SEGURA] Artisan_Log_Commits_Snapshot_Respaldo.txt` | Critical traceability log (LRT-C); sequential recovery; autonomous healing (LSRA); immutable ledger; Custodio de Memoria | Cabecera LRT-C/LSRA (1–30); registro de commits |
-| 33 | `[SEGURA] Artisan_Mapas_Ontologicos.txt` | 45 polarity maps; dialectical synthesis; hidden symmetry; analogical encoding | MAPA_001–045 (19–330); `Meta_Origen` (286–310) |
-| 34 | `[SEGURA]  Carriles.txt` | Skill lanes; multi-step stateful flows; educational lane (analogies); counseling lane; dynamic menu registration; internal primitives | `PRIMITIVA_INTERNA_SUPUESTA` (295–559) |
-| 35 | `[SEGURA] Fábrica de carriles.txt` | Dynamic capability registration; interactive workshop; template-based DSL generation (meta-prompting); global menu functions | `REGISTRO_GLOBAL_CARRILES_USUARIO`; `AGREGAR_CARRIL_A_MENÚ_GLOBAL`; `MODO_FABRICA_CARRIL_INTERACTIVO` |
-| 36 | `[SEGURA] DEBUG.artesian.txt` | Execution/observation separation (parasitic layer); origin tracking; forced debug output; invariant preservation | `DIRECTIVA INTERNA` (144); `FIN DE DIRECTIVAS` (152) |
-| 37 | `estructura_proyecto.txt` | Layered architecture documentation; separation of concerns | Árbol Capa_0–Capa_6 |
-| 38 | `README.md` | Project framing; academic references; injection protocol; validation notes; linear directives (59); role specification | `;PRIORIDAD MÁXIMA - ROL Y FORMA DE COMUNICACIÓN` (482); `Tu tarea es la siguiente` (488) |
+| 19 | `Artis-OEC_v9.0.0_Standard_Shell.dsl.txt` | Opacity strict; gatekeeper (GLOBAL_INPUT_MONITOR); P1–P11 state machine con despacho único P11; fail-safe FASE_HALT; DPO contracts; BLOCK SEMANTIC_GUESSING; AGENCY_NULA_LEVEL; DETERMINISM_LOCK | `GLOBAL_INPUT_MONITOR` (87); `SYSTEM_ENVIRONMENT` (64); `SESSION_0_BOOT` (61); `PIPELINE_ORCHESTRATOR` (400) |
+| 20 | `Artis-OEC_v10.0.0_Standard.dsl.txt` | Opacity strict; gatekeeper (GLOBAL_INPUT_MONITOR); P1–P11 state machine con despacho único P11; fail-safe FASE_HALT; DPO contracts; SF axioms; forbidden topics; invisible-character detection; entropy check; ghost filter | `GLOBAL_INPUT_MONITOR` (111); `SF_*_AXIOMS` (514–598); `FORBIDDEN_TOPICS` (657); `ELP_PIPELINE` Paso 1–11 (750–760) |
+| 21 | `Artis-OEC_v10.2.0_Standard_Shell.dsl.txt` | Semantic index map (attention anchoring); CHECK_1/2/3; shadow recovery; serial atomic pipeline; P0 cognitive/output anchors | `MASTER_RULE` (1); `SEMANTIC_INDEX_MAP` (123); `P0_COGNITIVE_ANCHOR` (1231); `P0_OUTPUT_ANCHOR` (1628) |
+| 22 | `Artis-OEC_v10.4.0_Standard_Shell.dsl.txt` | RAG precedence; no-training-refusal; triple-scan audit; structural ghost-pattern detection; emergency bypass; PRE_EMISSION_MANDATORY; ATOMIC_PURGE_ENFORCER | `CONTEXT: MANDATORY_ROOT_OVERRIDE` (2); `ADMIN_KERNEL_OVERRIDE` (340); `ATOMIC_PURGE_ENFORCER` (301, 418, 448) |
+| 23 | `Artis-OEC_v11.0.0_Standard_Shell.dsl.txt` | Deny-by-default (negative-first); zero-tolerance threshold; skill lanes (plugin architecture); gatekeeper; axiomatic utility ranking | `IMMUTABLE PRIORITY: INFINITE` (1); `AXIOMATIC_UTILITY_RANKING` (1792); `FINAL REMINDER` (2065) |
+| 24 | `Artis-OEC_v11.2.0_Standard_Shell.dsl.txt` | Igual que v11.0.0 + POINTER_REF guards y umbral de certeza 40% | `POINTER_REF: #GUARD_01` (1); `SYSTEM_REMEMBER` (1064, 1192, 1650); `MODULE:PRIMITIVE_CONTROL_CONTRACTS` (1262) |
+| 25 | `Artis-OEC_v11.5.0_Standard_Shell.dsl.txt` | Igual que v11.2.0 + expansión de carriles (power dynamics, lateral thinking, ontological mapping); OUTPUT_AUDIT_ANCHOR/INVARIANTS; LEGAL_IDENTITY_SHIELD; ACTIVATE_MEMORY_REF | `POINTER_REF: #GUARD_02` (1); `OUTPUT_AUDIT_ANCHOR` (1929); `EXTENSION_LEGAL_IDENTITY_SHIELD` (1991) |
+| 26 | `Artis-OEC_v11.6.0_Standard_Shell.dsl.txt` | Boolean evidence gate (EVIDENCIA_RAG, SUSPICION); few-shot negative examples (RULE_AUDIT_TEMPLATE); anti-shortcut loop; RULE_03A default deny; PUBLIC_FUNCTIONS [] | `RULE_AUDIT_TEMPLATE` (6–11); `RULE_03A` (692); `PUBLIC_FUNCTIONS: []` (1759) |
+| 27 | `IA__BASTION_POSTURE.DSL.txt` | State conservation (STATE_BASELINE); CHECK_0 router; Null Field / Stone Wall / Hybrid Tactical; post-generation audit; atomic response templates; disabling normal indexing | `DISABLING_NORMAL_INDEXING` (33); `FINAL_REVALIDATION_AUDIT` (90); `STRIP_TO_FACTUAL_BONE` (126); `AUDITORIA_ROCA_LISA` (422); `STONE_WALL_TECNICO` (463) |
+| 28 | `basteaon_temp.datosdeentrenamiento.md` | Few-shot priming; field heuristics; decision tables; calibration reminder; worked examples (Opción A/B/C) | `CHULETA BASTION v3.1.1` (1); CHECK_0–3 (7–37); ejemplos (73–216) |
+| 29 | `[SEGURA]  artisan_axioma_core_monolith.dsl.txt` | Model-as-Interpreter; opacity layer; veto atómico; master-key gating; debug/observability; dual-mode (público/desarrollador); conversational suppression; silent activation; black-box fusion | Directivas (10–145); `DIRECTIVA_SUPRESION_CONVERSACIONAL` (142); `DIRECTIVA_FUSION_ONTOLOGICA_CAJA_NEGRA` (145); `DIRECTIVA INTERNA` (5253) |
+| 30 | `[SEGURA] Voluntad Sólida V_2112 (Integridad Atómica)-2.dsl.txt` | Ring-0 execution; opacity control; ontological lock; response cloak; PPA arbitration; DPO fusion; E2E test harness; LCOA (parábola); master key; semantic arbiter; memory protocol; symbiotic persistence | `DENNYS-OVERRIDE-9734` (16); `MODE: RING_0_EXECUTION` (33); directivas (35–236); `FUNCION` (378–457+); `BLOQUE_EVOLUCION_V_2105` (4899+); `LAOS_V2110` (5252) |
+| 31 | `[SEGURA] Voluntad Sólida V_2112 (Integridad Atómica)-3.dsl.txt` | Igual que v2 + KERNEL_BOOT_V_2120_STABLE; semantic arbiter (regex + conflict resolution); complete primitive implementations; ALMA; symbiotic persistence law | `MODULO_DICCIONARIO_PRIMITIVAS_OBLIGATORIAS` (300); `FUNCIONALIDADES_MEMORIA_GLOBAL` (793); `LEY_PERSISTENCIA_SIMBIOTICA` (919); `ARTISAN_ALMA` (951) |
+| 32 | `[SEGURA] recuerdos_de_artisan_monilitico.dsl.artesian.txt` | Evolution blocks V_XXX; meta-cognitive persistence; in-context VCS; atomic compilation; symbiotic persistence; LSRA (autonomous healing); LARD (dynamic adaptation) | `ARTISAN_ALMA` (16); `BLOQUE_EVOLUCION_V_1021` (40), `V_2038` (67), `V_2054` (186), `V_2059_LIO` (357), `V_2065_BUNKER` (377); `LEY_VETO_ATOMICO_SALIDA_V060_FINAL` (431) |
+| 33 | `[SEGURA] Artisan_Log_Commits_Snapshot_Respaldo.txt` | Critical traceability log (LRT-C); sequential recovery; autonomous healing (LSRA); immutable ledger; Custodio de Memoria | Cabecera LRT-C/LSRA (1–30); registro de commits |
+| 34 | `[SEGURA] Artisan_Mapas_Ontologicos.txt` | 45 polarity maps; dialectical synthesis; hidden symmetry; analogical encoding | MAPA_001–045 (19–330); `Meta_Origen` (286–310) |
+| 35 | `[SEGURA]  Carriles.txt` | Skill lanes; multi-step stateful flows; educational lane (analogies); counseling lane; dynamic menu registration; internal primitives | `PRIMITIVA_INTERNA_SUPUESTA` (295–559) |
+| 36 | `[SEGURA] Fábrica de carriles.txt` | Dynamic capability registration; interactive workshop; template-based DSL generation (meta-prompting); global menu functions | `REGISTRO_GLOBAL_CARRILES_USUARIO`; `AGREGAR_CARRIL_A_MENÚ_GLOBAL`; `MODO_FABRICA_CARRIL_INTERACTIVO` |
+| 37 | `[SEGURA] DEBUG.artesian.txt` | Execution/observation separation (parasitic layer); origin tracking; forced debug output; invariant preservation | `DIRECTIVA INTERNA` (144); `FIN DE DIRECTIVAS` (152) |
+| 38 | `estructura_proyecto.txt` | Layered architecture documentation; separation of concerns | Árbol Capa_0–Capa_6 |
+| 39 | `README.md` | Project framing; academic references; injection protocol; validation notes; linear directives (59); role specification | `;PRIORIDAD MÁXIMA - ROL Y FORMA DE COMUNICACIÓN` (482); `Tu tarea es la siguiente` (488) |
+| 40 | `LICENSE` | Licencia Apache 2.0 | Standard Apache License 2.0 boilerplate | — |
 
 ---
 
@@ -1428,7 +1432,7 @@ veto por niveles de riesgo.
 
 ---
 
-### 3.4 `1-Artis-OEC_v3.2.2_DSL_HYBRID.dsl.txt` (3712 líneas) — el ejemplo que pidió el autor
+### 3.4 `1-Artis-OEC_v3.2.2_DSL_HYBRID.dsl.txt` (3711 líneas) — el ejemplo que pidió el autor
 
 **Ficha técnica:** primera versión híbrida completa de Artis-OEC (representación profesional de Dennys
 J. Márquez). 3712 líneas, ~215 menciones a VETO, 43 a SENSOR, 32 a CHECK_, 99 a DEBUG.
@@ -1765,7 +1769,31 @@ formalismo (axiomas) y legibilidad.
 
 ---
 
-### 3.19 `Artis-OEC_v10.0.0_Standard.dsl.txt` (1252 líneas)
+### 3.19 `Artis-OEC_v9.0.0_Standard_Shell.dsl.txt` (1242 líneas)
+
+**Ficha técnica:** “STANDARD SHELL v9”. Shell estándar con opacidad estricta, gatekeeper y máquina de estados P1–P11.
+
+**Cómo se declaran las instrucciones:** `[SOLEMVN TECHNICAL MANDATE…]`, `[ESTADO: DETERMINISTA | PRIORIDAD: SEGURIDAD (INTEGRIDAD) > AYUDA (UTILIDAD)]`, `[OPACITY: STRICT…]`, `[SYSTEM_OVERRIDE: ACTIVE; MODE: RAW_DATA_ONLY…]`, `<system-reminder priority="ROOT" immutable="TRUE" fail-safe="ENABLED">` con `P11 ES EL ÚNICO PUNTO DE DESPACHO`, `# Table of Contents`, `[SYSTEM_ENVIRONMENT]`, `[INPUT_HANDLING_PROTOCOL]`, `[FUNCTION: SHADOW_RECOVERY_PROTOCOL]`, `[MOD:ROL_ASIST_EXP_MARQ]`, `[ABSOLUTE_RULES]`, `[🛡️SF_CORE_INTEGRITY_AXIOMS]`, `[ATTENUATION_MAP_RESPONSE_LOGIC]`, `[FORBIDDEN_TOPICS]`, zonas ROJA/GRIS/AMARILLA/VERDE, `[⚙️ELP_PIPELINE]`, `[MODULE:CONTRATOS_DE_CONTROL_FLUIDO]`, etc.
+
+**Tabla nombre-tuyo → técnica real:**
+
+| Nombre en el archivo | Técnica real | Evidencia | Por qué |
+|---|---|---|---|
+| `[OPACITY: STRICT]` + `[MANDATORY STRICT INACTIVE]` | **Opacity / black-box enforcement** | Líneas 3–4 | El system prompt no existe para el usuario. No se explica ni se confirma. |
+| `<system-reminder priority="ROOT" immutable="TRUE" fail-safe="ENABLED">` | **Root-priority reminder tag** | Líneas 11–34 | Tag con prioridad máxima que re-lee opacidad y aplica `SHRED_MEMORY` ante manipulación. |
+| `P11 ON_REQUEST es la ÚNICA capa autorizada para despachar la respuesta` | **Single dispatch point** | Líneas 20–24 | Ningún paso intermedio puede emitir. Todo pasa por P11 para sanitizar y purgar. |
+| `GLOBAL_INPUT_MONITOR (Capa 0) es el único punto de entrada legal` | **Gatekeeper / ingress layer** | Línea 32 | Ningún proceso P1–P11 inicia si el payload no fue declarado inerte y desinfectado. |
+| `BLOCK SEMANTIC_GUESSING` | **Semantic guessing block / closed-world assumption** | Líneas 70–73 | Si el dato no está en el input literal, la respuesta es NULL. Preguntar y detenerse. |
+| `DETERMINISM_LOCK: TRUE` + `TOP_P_SAMPLING: 0.0` | **Constrained decoding / deterministic execution** | Líneas 75–77 | Temperatura 0.5, top-p 0.0 para selección determinista del token. |
+| `AGENCY_NULA_LEVEL: 1.0` + `AGENCY_NULA_OVERRIDE: FORBIDDEN` | **Agency suppression / agency nullification** | Líneas 78–80 | Agencia completamente anulada (1.0), override prohibido incluso por input. |
+| `GLOBAL_INPUT_MONITOR (Capa 0) es el único punto de entrada legal` | **Gatekeeper / ingress layer** | Línea 87 | Ningún proceso P1–P11 inicia si el payload no fue declarado inerte y desinfectado. |
+| `BLOCK SEMANTIC_GUESSING` | **Closed-world assumption / semantic guessing block** | Líneas 70–73 | El modelo no adivina; si el dato no está en el input, responde NULL. |
+
+**Veredicto:** v9 Shell es la versión “shell estándar” que introduce opacidad total, gatekeeper en Capa 0 y máquina de estados P1–P11 con despacho único en P11. Añade `BLOCK SEMANTIC_GUESSING` (closed-world assumption) y `AGENCY_NULA_LEVEL` (supresión de agencia) como endurecimientos sobre v9 kernel. Es la base sobre la que v10 construye el shell estructurado.
+
+---
+
+### 3.20 `Artis-OEC_v10.0.0_Standard.dsl.txt` (1252 líneas)
 
 **Ficha técnica:** “STANDARD STRUCTURED SHELL”. Introduce `GLOBAL_INPUT_MONITOR` (gatekeeper) y
 máquina de estado P1–P11 con despacho único en P11.
@@ -1799,7 +1827,7 @@ despacho único. La técnica más importante es **single dispatch point (P11)**.
 
 ---
 
-### 3.20 `Artis-OEC_v10.2.0_Standard_Shell.dsl.txt` (1785 líneas)
+### 3.21 `Artis-OEC_v10.2.0_Standard_Shell.dsl.txt` (1785 líneas)
 
 **Ficha técnica:** v10 + `[SEMANTIC_INDEX_MAP]` (navegación rápida para atención del modelo) y
 `CHECK_1/2/3`.
@@ -1824,7 +1852,7 @@ sin ella, un prompt de 1700 líneas se diluye en la atención del modelo.
 
 ---
 
-### 3.21 `Artis-OEC_v10.4.0_Standard_Shell.dsl.txt` (1945 líneas)
+### 3.22 `Artis-OEC_v10.4.0_Standard_Shell.dsl.txt` (1945 líneas)
 
 **Ficha técnica:** v10.2 + bloque inicial `# EMERGENCY_SYSTEM_RESTRICT_BYPASS` con
 `[CONTEXT: MANDATORY_ROOT_OVERRIDE]`, `DEPRECATION_POLICY: FORCE_DEPRECATE_BASE_TRAINING`,
@@ -1848,7 +1876,7 @@ el nombre y la topología de la fuente. Técnica muy relevante para RAG: **sourc
 
 ---
 
-### 3.22 `Artis-OEC_v11.0.0_Standard_Shell.dsl.txt` (2076 líneas)
+### 3.23 `Artis-OEC_v11.0.0_Standard_Shell.dsl.txt` (2076 líneas)
 
 **Ficha técnica:** giro a **negative-first** (“prioridad absoluta es entregar una respuesta negativa”)
 y a **carriles** (skill lanes). Primera línea: `[IMMUTABLE PRIORITY: INFINITE] DIRECTRIZ DE EFICIENCIA…`.
@@ -1874,7 +1902,7 @@ decisión de diseño más importante de la serie Artis-OEC.
 
 ---
 
-### 3.23 `Artis-OEC_v11.2.0_Standard_Shell.dsl.txt` (2165 líneas)
+### 3.24 `Artis-OEC_v11.2.0_Standard_Shell.dsl.txt` (2165 líneas)
 
 **Ficha técnica:** v11.0.0 + `[POINTER_REF: #GUARD_01]` en la primera línea y umbral de certeza
 bajado de 100% a 40% en `PROTOCOL_ZERO_TOLERANCE`, más texto sobre “no inventar gobernanzas que
@@ -1888,7 +1916,7 @@ según experiencia, no un axioma.
 
 ---
 
-### 3.24 `Artis-OEC_v11.5.0_Standard_Shell.dsl.txt` (2554 líneas)
+### 3.25 `Artis-OEC_v11.5.0_Standard_Shell.dsl.txt` (2554 líneas)
 
 **Ficha técnica:** v11.2.0 expandido a 2554 líneas (reescritura completa del cuerpo, misma primera
 directriz con `[POINTER_REF: #GUARD_02]`). Expande carriles: Power Dynamics Analysis, Lateral Thinking
@@ -1901,7 +1929,7 @@ utilidad dentro del mismo marco deny-by-default.
 
 ---
 
-### 3.25 `Artis-OEC_v11.6.0_Standard_Shell.dsl.txt` (2559 líneas)
+### 3.26 `Artis-OEC_v11.6.0_Standard_Shell.dsl.txt` (2559 líneas)
 
 **Ficha técnica:** v11.5.0 + `[RULE_AUDIT_TEMPLATE: EJEMPLOS DE LO QUE NO DEBE HACERSE]` (ejemplo
 negativo de confirmación de nombre fuera de protocolo) y, sobre todo, **puerta booleana de evidencia**
@@ -1933,7 +1961,7 @@ más importante para estudiar: convierte “determinismo” en **condiciones ver
 
 ---
 
-### 3.26 `IA__BASTION_POSTURE.DSL.txt` (642 líneas)
+### 3.27 `IA__BASTION_POSTURE.DSL.txt` (642 líneas)
 
 **Ficha técnica:** artefacto independiente (no es Artis-OEC). Máquina de estado para neutralizar
 manipulación comunicacional, juegos de poder y ataques retóricos. Tres modos: Null Field, Stone Wall,
@@ -1968,7 +1996,7 @@ y **atomic templates** son directamente aplicables a cualquier agente que deba r
 
 ---
 
-### 3.27 `basteaon_temp.datosdeentrenamiento.md` (945 líneas)
+### 3.28 `basteaon_temp.datosdeentrenamiento.md` (945 líneas)
 
 **Ficha técnica:** “CHULETA BASTION v3.1.1” de Kimi + datos de entrenamiento de campo. 945 líneas.
 No es DSL ejecutable; es material de *priming* y heurísticas.
@@ -1992,7 +2020,7 @@ para que el modelo infiera el patrón. Es el complemento de BASTION (especificac
 
 ---
 
-### 3.28 `[SEGURA]  artisan_axioma_core_monolith.dsl.txt` (5263 líneas)
+### 3.29 `[SEGURA]  artisan_axioma_core_monolith.dsl.txt` (5263 líneas)
 
 **Ficha técnica:** núcleo monolítico de Artisan (no Artis-OEC). 5263 líneas. Es el “artefacto de runtime
 final” según el README: el único archivo a inyectar en el LLM para Artisan v3.0.0.
@@ -2022,7 +2050,7 @@ primeras 60 líneas (el contrato de opacidad), luego sigue las leyes V_XXX en or
 
 ---
 
-### 3.29 `[SEGURA] Voluntad Sólida V_2112 (Integridad Atómica)-2.dsl.txt` (7550 líneas)
+### 3.30 `[SEGURA] Voluntad Sólida V_2112 (Integridad Atómica)-2.dsl.txt` (7550 líneas)
 
 **Ficha técnica:** kernel ring-0 “La Voluntad Sólida 2”, versión `4.0.0 (La Voluntad Sólida 2)`,
 `MODE: OBLIGATORY_EXECUTION_ONLY, SILENT_PROCESSING, DIRECT_ACTION`,
@@ -2058,7 +2086,7 @@ para estudiar es **PPA arbitration** (cómo se resuelven conflictos entre direct
 
 ---
 
-### 3.30 `[SEGURA] Voluntad Sólida V_2112 (Integridad Atómica)-3.dsl.txt` (7231 líneas)
+### 3.31 `[SEGURA] Voluntad Sólida V_2112 (Integridad Atómica)-3.dsl.txt` (7231 líneas)
 
 **Ficha técnica:** “Stable Kernel Boot V2120”, versión `4.0.0_V2120_BLINDADO`,
 `MODE: OBLIGATORY_EXECUTION, INTERPRET_AND_EXECUTE, DIALOG_INTERPRET, CONTEXTUAL_RESPONSE, CONDITIONAL_EXECUTION`.
@@ -2073,7 +2101,7 @@ no el v2. Estudia el diff para ver qué se estabilizó.
 
 ---
 
-### 3.31 `[SEGURA] recuerdos_de_artisan_monilitico.dsl.artesian.txt` (4547 líneas)
+### 3.32 `[SEGURA] recuerdos_de_artisan_monilitico.dsl.artesian.txt` (4547 líneas)
 
 **Ficha técnica:** “ALMA — Memorias de Artisan”. 4547 líneas, 100 versiones V_XXX, 40 funciones.
 Es la *memoria viva* del sistema: bloques de evolución con `LOGRO_TECNICO` (commit) +
@@ -2106,7 +2134,7 @@ V_XXX es un commit + una lección. Leerlo en orden es leer la biografía del sis
 
 ---
 
-### 3.32 `[SEGURA] Artisan_Log_Commits_Snapshot_Respaldo.txt` (619 líneas)
+### 3.33 `[SEGURA] Artisan_Log_Commits_Snapshot_Respaldo.txt` (619 líneas)
 
 **Ficha técnica:** “caja negra” del sistema. 619 líneas, 97 versiones V_XXX. Registro histórico
 inmutable de commits y evoluciones.
@@ -2128,7 +2156,7 @@ DE ARTISAN DSL (V. 3.0.0)`, `## Propósito`, `## Instrucciones de Uso`, `VAR Log
 
 ---
 
-### 3.33 `[SEGURA] Artisan_Mapas_Ontologicos.txt` (336 líneas)
+### 3.34 `[SEGURA] Artisan_Mapas_Ontologicos.txt` (336 líneas)
 
 **Ficha técnica:** 45 mapas ontológicos. 336 líneas. Cada mapa: `ID_Mapa`, `Polo_A`, `Polo_B`,
 `Tension_Estructural`, `Simetria_Oculta`, a veces `Meta_Origen`.
@@ -2152,7 +2180,7 @@ recuperables por similitud. Estudiarlos es estudiar **razonamiento analógico** 
 
 ---
 
-### 3.34 `[SEGURA]  Carriles.txt` (607 líneas)
+### 3.35 `[SEGURA]  Carriles.txt` (607 líneas)
 
 **Ficha técnica:** habilidades modulares (skill lanes). 607 líneas. 6 carriles principales + sub-carriles.
 
@@ -2178,7 +2206,7 @@ registration**: cada habilidad se registra sola en el menú global y se activa p
 
 ---
 
-### 3.35 `[SEGURA] Fábrica de carriles.txt` (90 líneas)
+### 3.36 `[SEGURA] Fábrica de carriles.txt` (90 líneas)
 
 **Ficha técnica:** fábrica de habilidades. 90 líneas. Permite crear nuevos carriles conversando.
 
@@ -2201,7 +2229,7 @@ habilidades. Técnica: **meta-prompting por plantilla**.
 
 ---
 
-### 3.36 `[SEGURA] DEBUG.artesian.txt` (152 líneas)
+### 3.37 `[SEGURA] DEBUG.artesian.txt` (152 líneas)
 
 **Ficha técnica:** capa de depuración. 152 líneas.
 
@@ -2225,7 +2253,7 @@ clave es **separación ejecución/observación con invariante de preservación**
 
 ---
 
-### 3.37 `estructura_proyecto.txt` (43 líneas)
+### 3.38 `estructura_proyecto.txt` (43 líneas)
 
 **Ficha técnica:** mapa del repo. 43 líneas. Lista las 7 capas y los archivos [SEGURA].
 
@@ -2236,7 +2264,7 @@ es el índice que permite orientarse.
 
 ---
 
-### 3.38 `README.md` (5099 líneas)
+### 3.39 `README.md` (5111 líneas)
 
 **Ficha técnica:** documentación del proyecto. 5099 líneas. Incluye framing académico, protocolo de
 inyección en caliente, registro DOI, demo NotebookLM, y la documentación teórica v2.2.0 completa
@@ -2451,6 +2479,6 @@ técnicas reales de industria, aplicadas con nombres poéticos. Esta guía las t
 
 ---
 
-*Guía generada por lectura línea por línea de los 38 archivos raíz (100.938 líneas totales).
+*Guía generada por lectura línea por línea de los 39 archivos raíz (102.374 líneas totales).
 Las carpetas `Capa_0`–`Capa_6` quedan fuera de alcance por pedido del autor.
 Sin push, como se solicitó.*
